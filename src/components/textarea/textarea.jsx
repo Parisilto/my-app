@@ -1,0 +1,10 @@
+import styled from "./textarea.module.css"
+function Textarea(props) {
+  return (
+    <div className={styled.textareaWrapper}>
+      <label >{props.label}</label>
+      <textarea value={props.value} name={props.name} onChange={props.handleChange}></textarea>
+    </div>
+  )
+}
+export default Textarea;
